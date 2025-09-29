@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Modulo di Feedback </h1>
+    <form id="formReg">
+        <fieldset>
+            <legend>dati personali</legend>
+  <label for="fname">Nome:</label> <br><br>
+  <input type="text" id="nome" name="fname"><br><br>
+
+  <label for="email">email:</label><br><br> 
+  <input type="email" id="email" name="email"><br><br>
+  </fieldset>
+  
+  <fieldset>
+    <legend>Data e Ora</legend>
+    <label for="fname">Data del feedback:</label> <br><br>
+  <input type="date" id="data" name="fname"><br><br>
+
+  <label for="fname">Ora del feedback:</label> <br><br>
+  <input type="time" id="ora" name="fname"><br><br>
+  </fieldset>
+  
+
+  <fieldset>
+    <legend>Messaggio</legend>
+    <label for="fname">Messaggio:</label> <br><br>
+  <textarea id="w3review" name="w3review" rows="4" cols="50">
+  </textarea>
+
+  </fieldset>
+
+
+
+<fieldset>
+
+    <legend>Opzioni</legend>
+    <input type="checkbox" id="condizioni" name="condizioni">
+    <label for="condizioni">Iscriviti alla newsletter :</label><br><br>
+    
+</fieldset>
+
+
+<input type="submit"  value="Invia feedback">
+<br><br>
+<div id="riepilogo"></div>
+</form>
+<script src="repilogo.js" defer></script>
+
+</body>
+</html>
